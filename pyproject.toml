@@ -1,5 +1,5 @@
 [project]
-name = "flutter-mcp-server"
+name = "iflow-mcp_flutter-mcp-server"
 version = "0.1.1"
 description = "MCP server providing real-time Flutter/Dart documentation to AI assistants"
 readme = "docs/README.md"
